@@ -176,6 +176,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 # Step 29
 ## Now we want to run our bot. Copy and paste the following line to do so:
 `python3 bot.py`
+
 ![start bot](http://www.brick.technology/images/github_bot/startbot.PNG)
 
 # Step 30
@@ -193,12 +194,12 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 # You are DONE! 
 ### You can now watch trades come in from your PowerShell window (only will trade when alerted by trading view)
 
-# Whenever you are ready, Press **CTRL+A+D** to detach from your bot window in PowerShell
-### Exit Powershell
-### Your bot will now run 24/7. All you need to do now is set the trading view alerts and strategies!
-
-# Have fun!
-## Disclaimer: I have only done this with paper trading, but it works just as well with live trading. Trade with real money at your own risk! 
+### 1. Whenever you are ready, Press **CTRL+A+D** to detach from your bot window in PowerShell
+### 2. Exit Powershell
+### 3. Your bot will now run 24/7. All you need to do now is set the trading view alerts and strategies!
+----------------------------------------------------------------------------------------------------------------
+### Have fun!
+### Disclaimer: I have only done this with paper trading, but it works just as well with live trading. Trade with real money at your own risk! 
 
 
 
