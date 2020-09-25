@@ -86,6 +86,20 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ## Once WSL is run in powershell (or you are in macOS/linux terminal), copy and paste the text below (replace the path and file name with your own)
 `cp /mnt/c/Users/YOUR_PC_USER_NAME_HERE/example_REPLACE_with_Your_own.pem ~/example_REPLACE_with_Your_own.pem`
 
+# Step 16
+## We need to change the file permissions so copy and paste this chmod command (replace with your linux subsystem username and .pem file name)
+`chmod 400 /home/YOUR_LINUX_SUBSYSTEM_USERNAME_HERE/example_REPLACE_with_Your_own.pem`
+
+# Step 17
+## SSH to server using the following line (remember to place with your own .pem file path and your own amazon DNS
+### Your powershell may ask if you are sure you want to connect. If so, type yes.
+`ssh -i "/home/YOUR_LINUX_SUBSYSTEM_USERNAME_HERE/example_REPLACE_with_Your_own.pem" ec2-user@COPY_AND_PASTE_THE_SERVER_DNS_FROM_YOUR_NOTEPAD_HERE`
+
+# Example 
+![ssh to server](http://www.brick.technology/images/github_bot/sshtoserver.PNG)
+
+
+
 
 
 
