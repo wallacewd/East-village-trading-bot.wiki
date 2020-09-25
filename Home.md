@@ -120,8 +120,9 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 1. `. venv/bin/activate`
 
 # Step 21
-## Install flask in the virtual environment (copy and paste the lines below into your terminal)
-1. 'pip install flask'
+## Install flask and requests in the virtual environment (copy and paste the lines below into your terminal)
+1. `pip install flask`
+2. `pip install requests`
 
 # Step 22
 ## Open FileZilla and go to **EDIT** -> **settings** -> **SFTP**
@@ -137,7 +138,31 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 4. Grab your Amazon host DNS from your note pad and paste in the **Host:** field
 5. Enter **ec2-user** for the **user** field (leave password blank)
 6. Click connect
+7. (You may get a window that says "Unknown host key". Press "**OK**" if you do.
 ![FileZilla Connect](http://www.brick.technology/images/github_bot/connectFile.png)
+
+# Step 24
+## Drag **config.py**, **bot.py**, and **ngrok-stable-linux-amd64.zip** over to the server's **/home/ec2-user/** folder (default folder in bottom left view)
+![Place Files Here](http://www.brick.technology/images/github_bot/filesdragged.png)
+
+# Step 25
+## Unzip ngrok (copy and paste the command below into your terminal)
+1. `unzip /home/ec2-user/ngrok-stable-linux-amd64.zip`
+![unzip](http://www.brick.technology/images/github_bot/unzipngrok.png)
+
+# Step 26
+## Open a new "screen" (copy and paste the command below into your terminal). This will open a blank terminal screen
+1. `screen -S ngrok`
+![new screen](http://www.brick.technology/images/github_bot/screenngrok.png)
+
+# Step 27
+## You can think of a screen as a window. We will run our programs in screens and detach to leave them running (like minimizing a window)
+1. `~/ngrok http 5000`
+
+
+
+
+
 
 
 
