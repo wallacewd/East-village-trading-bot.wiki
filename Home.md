@@ -83,20 +83,64 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ![wsl](http://www.brick.technology/images/github_bot/wsl.PNG)
 
 # Step 15 
-## Once WSL is run in powershell (or you are in macOS/linux terminal), copy and paste the text below (replace the path and file name with your own)
-`cp /mnt/c/Users/YOUR_PC_USER_NAME_HERE/example_REPLACE_with_Your_own.pem ~/example_REPLACE_with_Your_own.pem`
+## Once WSL is run in PowerShell (or you are in macOS/linux terminal), copy and paste the text below (replace the path and file name with your own)
+1. `cp /mnt/c/Users/YOUR_PC_USER_NAME_HERE/example_REPLACE_with_Your_own.pem ~/example_REPLACE_with_Your_own.pem`
 
 # Step 16
 ## We need to change the file permissions so copy and paste this chmod command (replace with your linux subsystem username and .pem file name)
-`chmod 400 /home/YOUR_LINUX_SUBSYSTEM_USERNAME_HERE/example_REPLACE_with_Your_own.pem`
+1. `chmod 400 /home/YOUR_LINUX_SUBSYSTEM_USERNAME_HERE/example_REPLACE_with_Your_own.pem`
 
 # Step 17
 ## SSH to server using the following line (remember to place with your own .pem file path and your own amazon DNS
-### Your powershell may ask if you are sure you want to connect. If so, type yes.
-`ssh -i "/home/YOUR_LINUX_SUBSYSTEM_USERNAME_HERE/example_REPLACE_with_Your_own.pem" ec2-user@COPY_AND_PASTE_THE_SERVER_DNS_FROM_YOUR_NOTEPAD_HERE`
+### Your PowerShell may ask if you are sure you want to connect. If so, type yes.
+1. `ssh -i "/home/YOUR_LINUX_SUBSYSTEM_USERNAME_HERE/example_REPLACE_with_Your_own.pem" ec2-user@COPY_AND_PASTE_THE_SERVER_DNS_FROM_YOUR_NOTEPAD_HERE`
 
 # Example 
 ![ssh to server](http://www.brick.technology/images/github_bot/sshtoserver.PNG)
+
+# Step 18
+## Now that we have successfully entered our server, copy and paste the following lines into PowerShell:
+1. `sudo yum update`
+2. `sudo amazon-linux-extras install python3.8`
+3. `sudo yum -y install python3-pip`
+4. `sudo yum install python-virtualenv`
+
+### After running all 4 lines my terminal looks like this:
+![After install](http://www.brick.technology/images/github_bot/virtualenvintall.PNG)
+
+# Step 19
+## Copy and paste the lines below into your terminal:
+1. `mkdir myproject`
+2. `cd myproject`
+3. `python3 -m venv venv`
+![example directory](http://www.brick.technology/images/github_bot/makedir.PNG)
+
+# Step 20
+## Create a virtual environment, this is where we will run our bot. (copy and paste the line below into your terminal)
+1. `. venv/bin/activate`
+
+# Step 21
+## Install flask in the virtual environment (copy and paste the lines below into your terminal)
+1. 'pip install flask'
+
+# Step 22
+## Open FileZilla and go to **EDIT** -> **settings** -> **SFTP**
+### 1. Click on "Add key file" and find your key-pair.pem for your server and click open
+### 2. Click "OK" to exit settings
+![sftp example](http://www.brick.technology/images/github_bot/filezilla1.png)
+
+# Step 23
+## Open Site Manager 
+1. Locate **File** on the top bar and click the button directly below it (see screenshot for example)
+2. Click **New site**
+3. Change protocol to **SFTP - SSH Transfer Protocol**
+4. Grab your Amazon host DNS from your note pad and paste in the **Host:** field
+5. Enter **ec2-user** for the **user** field (leave password blank)
+6. Click connect
+![FileZilla Connect](http://www.brick.technology/images/github_bot/connectFile.png)
+
+
+
 
 
 
