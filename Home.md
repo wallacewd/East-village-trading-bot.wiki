@@ -165,6 +165,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 
 # Step 28
 ## Your screen should look like the one below. Copy the forwarding url to your notepad. This is your webhook url to use on tradingview.
+![forwarding url](http://www.brick.technology/images/github_bot/ngrokfinal.png)
 ### Press **CTRL A+D** to detach from screen. Below is a guide on how to operate screens for your future reference:
 1. `screen -ls` - lists all attached/detached screens
 2. `screen -r screen_name_here` - Re-attaches to detached screen
@@ -176,6 +177,30 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ## Now we want to run our bot. Copy and paste the following line to do so:
 `python3 bot.py`
 ![start bot](http://www.brick.technology/images/github_bot/startbot.PNG)
+
+# Step 30
+## Create a alert on trading view for a stock/strategy of your choice
+### Place your webhook url from your notepad in the url field. **Make sure to add "/webhook" on the end of it**
+### Copy the following code into the alert message: 
+1. `{ 
+"symbol": "{{ticker}}", 
+"qty": "{{strategy.order.contracts}}", 
+"side": "{{strategy.order.action}}", 
+"type": "market",
+"time_in_force": "gtc" 
+}`
+
+# You are DONE! 
+### You can now watch trades come in from your PowerShell window (only will trade when alerted by trading view)
+
+# Whenever you are ready, Press **CTRL+A+D** to detach from your bot window in PowerShell
+### Exit Powershell
+### Your bot will now run 24/7. All you need to do now is set the trading view alerts and strategies!
+
+# Have fun!
+## Disclaimer: I have only done this with paper trading, but it works just as well with live trading. Trade with real money at your own risk! 
+
+
 
 
 
