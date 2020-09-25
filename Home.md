@@ -20,57 +20,67 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ### Download the [East Village Trading Robot folder](https://github.com/wallacewd/East-village-trading-bot)
 
 # Step 2
-### Grab your API keys from Alpaca. Open your editor of choice, place them in config.py and save
-> This works with live or paper trading. I recommend using the paper money api keys
+## Grab your API keys from Alpaca. Open your editor of choice, place them in config.py and save
+###This works with live or paper trading. I recommend using the paper money api keys
 ![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
 ![Config.py api key entry](http://www.brick.technology/images/github_bot/configKey.png)
 
 # Step 3
-### Login to your AWS account
-> Sign into aws console
+## Login to your AWS account
+### Sign into aws console
 ![AWS console login](http://www.brick.technology/images/github_bot/console_login.PNG)
 
 # Step 4
 ## Launch virtual machine
+
 ![Create virtual aws machine](http://www.brick.technology/images/github_bot/virtualMachine.PNG)
 
 # Step 5
 ## Select amazon linux 2 (should be first in the list of results)
+
 ![Amazon Linux](http://www.brick.technology/images/github_bot/amazon_linux2.PNG)
 
 # Step 6
 ## Choose instance: select "t2.micro" -> Press: Review and Launch
+
 ![Select Instance](http://www.brick.technology/images/github_bot/freetier.PNG)
 
 # Step 7
 ## Review instance -> Press: Launch
+
 ![Launch Instance](http://www.brick.technology/images/github_bot/pressLaunch.PNG)
 
 # Step 8
 ## Create key pair, download .pem file and press launch instance
 ### Save the downloaded key pair to your user folder: (ex: C:/Users/**your pc user name here**/example.pem)`
+
 ![Create Key-Pair](http://www.brick.technology/images/github_bot/key_pair_alert.PNG)
 
 # Step 9
 ## Launch and view instance
+
 ![View Instance](http://www.brick.technology/images/github_bot/viewinstance.PNG)
 
 # Step 10
 ## Click any blank space in the instance (name field) and the instance summary will appear 
 ### Copy the Public IPv4 DNS address and place it in a text document for later
+
 ![Amazon DNS](http://www.brick.technology/images/github_bot/amazonDNS.png)
 
 # Step 11
 ## Login to your [ngrok](https://ngrok.com/) account. After you login you will see see the screen below.
 ### Download the linux (ARM64) file (this is for your linux server). And copy the authentication token into your notepad for later
+
 ![ngrok authtoken and download](http://www.brick.technology/images/github_bot/ngrokWebsite.PNG)
 
 # Step 12
 ## Login to your [ngrok](https://ngrok.com/) account. After you login you will see see the screen below.
 ### Download the linux (ARM64) file (this is for your linux server). And copy the authentication token into your notepad for later
+
 ![ngrok authtoken and download](http://www.brick.technology/images/github_bot/ngrokWebsite.PNG)
 
 # HALFWAY THERE! You should have a text document for reference that looks like this now:
+
 ![notepad progress](http://www.brick.technology/images/github_bot/notepadprogress.png)
 
 # Step 13 (Microsoft Windows users only)
@@ -80,6 +90,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 # Step 14 (Microsoft Windows users only)
 ## Open Powershell and type" **WSL** "
 ### ** SKIP IF: you are running macOS or linux **
+
 ![wsl](http://www.brick.technology/images/github_bot/wsl.PNG)
 
 # Step 15 
@@ -96,6 +107,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 1. `ssh -i "/home/YOUR_LINUX_SUBSYSTEM_USERNAME_HERE/example_REPLACE_with_Your_own.pem" ec2-user@COPY_AND_PASTE_THE_SERVER_DNS_FROM_YOUR_NOTEPAD_HERE`
 
 # Example 
+
 ![ssh to server](http://www.brick.technology/images/github_bot/sshtoserver.PNG)
 
 # Step 18
@@ -106,6 +118,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 4. `sudo yum install python-virtualenv`
 
 ### After running all 4 lines my terminal looks like this:
+
 ![After install](http://www.brick.technology/images/github_bot/virtualenvintall.PNG)
 
 # Step 19
@@ -113,6 +126,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 1. `mkdir myproject`
 2. `cd myproject`
 3. `python3 -m venv venv`
+
 ![example directory](http://www.brick.technology/images/github_bot/makedir.PNG)
 
 # Step 20
@@ -128,6 +142,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ## Open FileZilla and go to **EDIT** -> **settings** -> **SFTP**
 ### 1. Click on "Add key file" and find your key-pair.pem for your server and click open
 ### 2. Click "OK" to exit settings
+
 ![sftp example](http://www.brick.technology/images/github_bot/filezilla1.png)
 
 # Step 23
@@ -139,21 +154,26 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 5. Enter **ec2-user** for the **user** field (leave password blank)
 6. Click connect
 7. (You may get a window that says "Unknown host key". Press "**OK**" if you do.
+
 ![FileZilla Connect](http://www.brick.technology/images/github_bot/connectFile.png)
 
 # Step 24
 ## Drag **config.py**, **bot.py**, and **ngrok-stable-linux-amd64.zip** over to the server's **/home/ec2-user/myproject/** folder
+
 ![Almost the right place](http://www.brick.technology/images/github_bot/filemove.png)
+
 ![Place files here](http://www.brick.technology/images/github_bot/finalmove.png)
 
 # Step 25
 ## Unzip ngrok (copy and paste the command below into your terminal)
 1. `unzip /home/ec2-user/myproject/ngrok-stable-linux-amd64.zip`
+
 ![unzip](http://www.brick.technology/images/github_bot/unzipngrok.png)
 
 # Step 26
 ## Open a new "screen" (copy and paste the command below into your terminal). This will open a blank terminal screen
 1. `screen -S ngrok`
+
 ![new screen](http://www.brick.technology/images/github_bot/screenngrok.png)
 
 # Step 27
@@ -161,6 +181,7 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 1. First, copy and paste the **./ngrok authtoken** from your notepad and paste it in the new "screen"
 2. Copy the line below to launch ngrok and press enter
 `~/myproject/ngrok http 5000`
+
 ![http 5000](http://www.brick.technology/images/github_bot/newscreenngrok.PNG)
 
 # Step 28
