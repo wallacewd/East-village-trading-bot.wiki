@@ -60,6 +60,36 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ### Copy the Public IPv4 DNS address and place it in a text document for later
 ![Amazon DNS](http://www.brick.technology/images/github_bot/amazonDNS.png)
 
+# Step 11
+## Login to your [ngrok](https://ngrok.com/) account. After you login you will see see the screen below.
+### Download the linux (ARM64) file (this is for your linux server). And copy the authentication token into your notepad for later
+![ngrok authtoken and download](http://www.brick.technology/images/github_bot/ngrokWebsite.PNG)
+
+# Step 12
+## Login to your [ngrok](https://ngrok.com/) account. After you login you will see see the screen below.
+### Download the linux (ARM64) file (this is for your linux server). And copy the authentication token into your notepad for later
+![ngrok authtoken and download](http://www.brick.technology/images/github_bot/ngrokWebsite.PNG)
+
+# HALFWAY THERE! You should have a text document for reference that looks like this now:
+![notepad progress](http://www.brick.technology/images/github_bot/notepadprogress.png)
+
+# Step 13 (Microsoft Windows users only)
+## Install WSL version 2 (windows subsystem for linux). Follow [Microsoft's WSL install guide](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+### ** SKIP IF: wsl is already installed or you are running macOS or linux **
+
+# Step 14 (Microsoft Windows users only)
+## Open Powershell and type" **WSL** "
+### ** SKIP IF: you are running macOS or linux **
+![wsl](http://www.brick.technology/images/github_bot/wsl.PNG)
+
+# Step 15 
+## Once WSL is run in powershell (or you are in macOS/linux terminal), copy and paste the text below (replace the path and file name with your own)
+`cp /mnt/c/Users/YOUR_PC_USER_NAME_HERE/example_REPLACE_with_Your_own.pem ~/example_REPLACE_with_Your_own.pem`
+
+
+
+
+
 
 
 
