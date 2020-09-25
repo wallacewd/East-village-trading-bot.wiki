@@ -20,7 +20,46 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ### Download the [East Village Trading Robot folder](https://github.com/wallacewd/East-village-trading-bot)
 
 # Step 2
-### Grab your API keys from Alpaca and place them in config.py
+### Grab your API keys from Alpaca. Open your editor of choice, place them in config.py and save
 > This works with live or paper trading. I recommend using the paper money api keys
- 
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![Config.py api key entry](http://www.brick.technology/images/github_bot/configKey.png)
+
+# Step 3
+### Login to your AWS account
+> Sign into aws console
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+# Step 4
+## Create virtual machine
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+# Step 5
+## Select amazon linux 2 (should be first in the list of results)
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+# Step 6
+## Choose instance: select "t2.micro" -> Press: Review and Launch
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+# Step 7
+## Review instance -> Press: Launch
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+# Step 8
+## Create key pair, download .pem file and press launch instance
+### Save the downloaded key pair to your user folder: (ex: C:/Users/**your pc user name here**/example.pem)`
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+# Step 9
+## Launch and view instance
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+# Step 10
+## Click any blank space in the instance (name field) and the instance summary will appear 
+### Copy the Public IPv4 DNS address and place it in a text document for later
+![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+
+
+
 
