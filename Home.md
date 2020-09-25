@@ -17,6 +17,10 @@ Bookmark these sites and remember your logins as you may need to revisit these s
 Alright, now for the fun part. You are only 15 minutes away from having your own 24/7 stock trading robot.
 
 # Step 1
+### Download the [East Village Trading Robot folder](https://github.com/wallacewd/East-village-trading-bot)
 
-
+# Step 2
+### Grab your API keys from Alpaca and place them in config.py
+> This works with live or paper trading. I recommend using the paper money api keys
+ 
 
