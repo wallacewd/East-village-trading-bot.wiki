@@ -142,12 +142,13 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 ![FileZilla Connect](http://www.brick.technology/images/github_bot/connectFile.png)
 
 # Step 24
-## Drag **config.py**, **bot.py**, and **ngrok-stable-linux-amd64.zip** over to the server's **/home/ec2-user/** folder (default folder in bottom left view)
-![Place Files Here](http://www.brick.technology/images/github_bot/filesdragged.png)
+## Drag **config.py**, **bot.py**, and **ngrok-stable-linux-amd64.zip** over to the server's **/home/ec2-user/myproject/** folder
+![Almost the right place](http://www.brick.technology/images/github_bot/filemove.png)
+![Place files here](http://www.brick.technology/images/github_bot/finalmove.png)
 
 # Step 25
 ## Unzip ngrok (copy and paste the command below into your terminal)
-1. `unzip /home/ec2-user/ngrok-stable-linux-amd64.zip`
+1. `unzip /home/ec2-user/myproject/ngrok-stable-linux-amd64.zip`
 ![unzip](http://www.brick.technology/images/github_bot/unzipngrok.png)
 
 # Step 26
@@ -157,7 +158,24 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 
 # Step 27
 ## You can think of a screen as a window. We will run our programs in screens and detach to leave them running (like minimizing a window)
-1. `~/ngrok http 5000`
+1. First, copy and paste the **./ngrok authtoken** from your notepad and paste it in the new "screen"
+2. Copy the line below to launch ngrok and press enter
+`~/myproject/ngrok http 5000`
+![http 5000](http://www.brick.technology/images/github_bot/newscreenngrok.PNG)
+
+# Step 28
+## Your screen should look like the one below. Copy the forwarding url to your notepad. This is your webhook url to use on tradingview.
+### Press **CTRL A+D** to detach from screen. Below is a guide on how to operate screens for your future reference:
+1. `screen -ls` - lists all attached/detached screens
+2. `screen -r screen_name_here` - Re-attaches to detached screen
+3. `screen -S screen_name_here` - Starts a new screen with the name screen_name_here (replace with the name you want)
+4. **CTRL+A+D** = Detach from screen
+5. **CTRL+C** = Quits the currently attached screen (we generally don't want to do this if we want our bot to stay on).
+
+# Step 29
+## Now we want to run our bot. Copy and paste the following line to do so:
+`python3 bot.py`
+![start bot](http://www.brick.technology/images/github_bot/startbot.PNG)
 
 
 
