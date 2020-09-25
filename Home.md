@@ -28,37 +28,37 @@ Alright, now for the fun part. You are only 15 minutes away from having your own
 # Step 3
 ### Login to your AWS account
 > Sign into aws console
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![AWS console login](http://www.brick.technology/images/github_bot/console_login.PNG)
 
 # Step 4
-## Create virtual machine
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+## Launch virtual machine
+![Create virtual aws machine](http://www.brick.technology/images/github_bot/virtualMachine.PNG)
 
 # Step 5
 ## Select amazon linux 2 (should be first in the list of results)
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![Amazon Linux](http://www.brick.technology/images/github_bot/amazon_linux2.PNG)
 
 # Step 6
 ## Choose instance: select "t2.micro" -> Press: Review and Launch
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![Select Instance](http://www.brick.technology/images/github_bot/freetier.PNG)
 
 # Step 7
 ## Review instance -> Press: Launch
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![Launch Instance](http://www.brick.technology/images/github_bot/pressLaunch.PNG)
 
 # Step 8
 ## Create key pair, download .pem file and press launch instance
 ### Save the downloaded key pair to your user folder: (ex: C:/Users/**your pc user name here**/example.pem)`
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![Create Key-Pair](http://www.brick.technology/images/github_bot/key_pair_alert.PNG)
 
 # Step 9
 ## Launch and view instance
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![View Instance](http://www.brick.technology/images/github_bot/viewinstance.PNG)
 
 # Step 10
 ## Click any blank space in the instance (name field) and the instance summary will appear 
 ### Copy the Public IPv4 DNS address and place it in a text document for later
-![Alpaca api key](http://www.brick.technology/images/github_bot/apiKey.png)
+![Amazon DNS](http://www.brick.technology/images/github_bot/amazonDNS.png)
 
 
 
